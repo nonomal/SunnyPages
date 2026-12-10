@@ -1,233 +1,129 @@
-
-
-本项目历经多次大版本的多次迭代和推送，现在将早期源码开源共享，提供参考
-
-其中每一个文件夹都是一个时期的版本完整源码。
-
-
-
-> Provide a README introduction in multiple languages
+﻿> [!IMPORTANT]
+> <a href="https://sniparc.mosuzo.com/"><img src="https://sniparc.mosuzo.com/_astro/apple-touch-icon.C6XTi3Vw_1WrNIh.png" width="32" height="32" alt="SnipArc Logo"></a> **从这里迁移到 SnipArc**
 >
-> 提供多语言版本的README介绍
+> **2026.12.01** · 欢迎迁移到下一代截图与标注工具 **SnipArc**。我们会持续更新和维护 SnipArc，欢迎下载体验。
 >
-> → [English](./README.md) / [简体中文](./README.zh_CN.md) 
+> **[下载 SnipArc](https://sniparc.mosuzo.com/)** · [探索 Mosuzo Studio 的更多作品](https://mosuzo.com/)
 
+---
 
+# SunnyCapturer
 
-## 官方网址
+适用于 Windows、macOS 和 Linux 的截图工具，支持标注、贴图、离线 OCR、图片翻译、录屏和 GIF 导出。
 
-- 最新官网 / 发布日志：[https://sunnycapturer.xmuli.tech](https://sunnycapturer.xmuli.tech/)
-- 下载地址：[https://github.com/XMuli/SunnyCapturer/releases](https://github.com/XMuli/SunnyCapturer/releases)
-- 软件商城：微软商城 & Linux 各大应用商城
+**最新版本 v5.3.1** · Qt / C++ · GitHub 历史下载约 4 万次
 
+[原项目官网](https://sunnycapturer.xmuli.tech/) · [GitHub Releases](https://github.com/XMuli/SunnyCapturer/releases) · [作品档案](https://screenshot-archive.xmuli.tech/sunnycapturer/) · [English](README.md)
 
+![SunnyCapturer 界面](_media/images/readme-sunnycapturer.jpg)
 
-Note：支持平台版本、芯片，版本可以参考历史日志；GitHub Release 永远是最新的首发地址，而应用商城可能版本稍落后一些。
+## 历史上架商店
 
+| 商店 | 平台与入口 |
+| --- | --- |
+| <img src="./_media/images/readme-brands/store.svg" width="22" height="22" alt="Microsoft Store" title="Microsoft Store"> **Microsoft Store** | Windows · [SunnyCapturer](https://apps.microsoft.com/detail/9N1TPFK4NCBL) |
+| <img src="./_media/images/readme-brands/deepin.svg" width="22" height="22" alt="Deepin" title="Deepin"> **深度应用商店** | Linux · 商店内搜索 SunnyCapturer 或 Sunny |
+| **统信应用商店（UOS）** | Linux · 商店内搜索 SunnyCapturer 或 Sunny |
+| **星火应用商店（Spark Store）** | Linux · 商店内搜索 SunnyCapturer 或 Sunny |
 
+兼容清单也列有 openKylin 应用商店，暂未查到可核实的上架记录。
 
-## 里程碑
+## 操作系统兼容性
 
+| 平台 | 兼容清单记录的版本 | 架构 |
+| --- | --- | --- |
+| <img src="./_media/images/readme-brands/windows.svg" width="24" height="24" alt="Windows" title="Windows"> **Windows** | 7、8、8.1、10、11，以及 Windows Server 2008 R2 至 2025 的部分版本 | x86-64 · ARM64 |
+| <img src="./_media/images/readme-brands/macos.svg" width="24" height="24" alt="macOS" title="macOS"> **macOS** | 13 Ventura · 14 Sonoma · 15 Sequoia | Intel · Apple Silicon（视版本） |
+| <img src="./_media/images/readme-brands/linux.svg" width="24" height="24" alt="Linux" title="Linux"> **Linux** | 见下方发行版列表 | x86-64 · AArch64 · LoongArch64 |
 
+Windows 7 仅适用于 1.x–2.x 旧版。系统与架构的组合请以各版本发行包为准。
 
-### 5th 版本 - SunnyCapturer 5.x
+### Linux 发行版
 
-- 名称：SunnyCapturer 5.x
+<p><img src="./_media/images/readme-brands/ubuntu.svg" width="26" height="26" alt="Ubuntu" title="Ubuntu"> &nbsp; <img src="./_media/images/readme-brands/deepin.svg" width="26" height="26" alt="Deepin" title="Deepin"> &nbsp; <img src="./_media/images/readme-brands/debian.svg" width="26" height="26" alt="Debian" title="Debian"> &nbsp; <img src="./_media/images/readme-brands/archlinux.svg" width="26" height="26" alt="Arch Linux" title="Arch Linux"> &nbsp; <img src="./_media/images/readme-brands/fedora.svg" width="26" height="26" alt="Fedora" title="Fedora"> &nbsp; <img src="./_media/images/readme-brands/linuxmint.svg" width="26" height="26" alt="Linux Mint" title="Linux Mint"> &nbsp; <img src="./_media/images/readme-brands/manjaro.svg" width="26" height="26" alt="Manjaro" title="Manjaro"> &nbsp; <img src="./_media/images/readme-brands/opensuse.svg" width="26" height="26" alt="openSUSE" title="openSUSE"></p>
 
-- 简介：Capturer是一款主打快速截图、贴图、快速预览、录屏和录制GIF的软件；使用快捷键可以快速选择感兴趣的桌面区域或窗口进行截图/录制，并将截图快速钉在桌面上；并且支持 OCR（多平台的在线接入 和 本地 CPU / GPU ） 和图片翻译
+<p><img src="./_media/images/readme-brands/kalilinux.svg" width="26" height="26" alt="Kali Linux" title="Kali Linux"> &nbsp; <img src="./_media/images/readme-brands/gentoo.svg" width="26" height="26" alt="Gentoo" title="Gentoo"> &nbsp; <img src="./_media/images/readme-brands/centos.svg" width="26" height="26" alt="CentOS" title="CentOS"> &nbsp; <img src="./_media/images/readme-brands/elementary.svg" width="26" height="26" alt="elementary OS" title="elementary OS"> &nbsp; <img src="./_media/images/readme-brands/popos.svg" width="26" height="26" alt="Pop!_OS" title="Pop!_OS"> &nbsp; <img src="./_media/images/readme-brands/parrotsecurity.svg" width="26" height="26" alt="Parrot Security" title="Parrot Security"> &nbsp; <img src="./_media/images/readme-brands/zorin.svg" width="26" height="26" alt="Zorin OS" title="Zorin OS"></p>
 
-- 札记：
+- **版本示例：** Debian 11 和 12、Ubuntu 20.04／22.04／24.04 LTS、Deepin 20.7–20.9／23／25、openKylin 1.0.2 和 2.0、CentOS 7。
+- **清单中的其他发行版：** Arch Linux、BigLinux、CachyOS、Desktop Linux、Devuan、elementary OS、Fatdog64、Fedora、Gentoo、GXDE OS、Kali Linux、Kamuriki、KDE neon、Linux Mint、LMDE 6、Manjaro、NFSDesktop、Nobara、openEuler、openSUSE Leap、Parrot Security、Pop!_OS、Salix、铜豌豆（Tongwandou）、TUXEDO、统信 UOS、Windows Ubuntu、Zorin OS。
 
-  1. 主力开发时间为 6/9/2025 - 至今；会一直持续维护中。是当前最新的版本
+## 各系统运行截图
 
-  2. 核心功能：
+点击截图可查看原图。完整兼容清单见[支持的操作系统](./zh-cn/supported_os.md)。
 
-     - 全新 UI 设计，更加简约和美观，同时支持多种暗色主题
-     - 保留之前全部截图和标注功能；离线 OCR(CPU / GPU) 和 在线 OCR，在线图片翻译
-     - 上架微软商店，以及Linux 多个发行版的软件商店
-     - 支持视频录制功能
-     - 支持 GIF 录制功能
-     - 支持相机拍照功能
-     - 支持多文件类型快速预览
-     - 支持多设备时，切换当前麦克风、扬声器、相机
-     - 支持全局本机和仅当前用户的安装路径选择
-     - 支持多国语言翻译：English、简体中文、繁体中文、日本語、Português Brasil、Русский、Deutsch
+### Windows 11
 
-  3. 构建环境：
+<p><a href="./_media/images/run_exhibition/win11_01.jpg"><img src="./_media/images/run_exhibition/win11_01.jpg" alt="SunnyCapturer 在 Windows 11 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/win11_02.jpg"><img src="./_media/images/run_exhibition/win11_02.jpg" alt="SunnyCapturer 在 Windows 11 上的运行截图 2" width="420"></a></p>
 
-     Qt >= 6.8 | CMake >= 3.20 | MSVC >= 2022 | GCC >= 13
+<p><a href="./_media/images/run_exhibition/win11_03.jpg"><img src="./_media/images/run_exhibition/win11_03.jpg" alt="SunnyCapturer 在 Windows 11 上的运行截图 3" width="420"></a></p>
 
-  4. 支持 Windows 10-11  / Linux (Ubuntu 24.04 LTS / Deepin V23)
+### macOS 13
 
-- 源码：
+<p><a href="./_media/images/run_exhibition/macOS13_01.jpg"><img src="./_media/images/run_exhibition/macOS13_01.jpg" alt="SunnyCapturer 在 macOS 13 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/macOS13_02.jpg"><img src="./_media/images/run_exhibition/macOS13_02.jpg" alt="SunnyCapturer 在 macOS 13 上的运行截图 2" width="420"></a></p>
 
-  1. 官网介绍：[https://sunnycapturer.xmuli.tech](https://sunnycapturer.xmuli.tech/)
-  2. 源码镜像地址： [5th-SunnyCapturer-v5.x-Code](https://github.com/XMuli/SunnyCapturer/tree/master/5th-SunnyCapturer-v5.x-Code) TBD
-  3. 原始仓库地址： GitHub
-  4. 累计发布版本： [Release](https://github.com/XMuli/SunnyCapturer/releases) V5.0.0 - 至今（截至当前累计 ≥ 2个版本）
+### Debian 12
 
-- 截图效果：
+<p><a href="./_media/images/run_exhibition/Debian12_01.jpg"><img src="./_media/images/run_exhibition/Debian12_01.jpg" alt="SunnyCapturer 在 Debian 12 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/Debian12_02.jpg"><img src="./_media/images/run_exhibition/Debian12_02.jpg" alt="SunnyCapturer 在 Debian 12 上的运行截图 2" width="420"></a></p>
 
+<p><a href="./_media/images/run_exhibition/Debian12_03.jpg"><img src="./_media/images/run_exhibition/Debian12_03.jpg" alt="SunnyCapturer 在 Debian 12 上的运行截图 3" width="420"></a></p>
 
+### Ubuntu 20.04
 
-### 4th 版本 - SunnyCapturer 3.x
+<p><a href="./_media/images/run_exhibition/Ubuntu20.04_01.jpg"><img src="./_media/images/run_exhibition/Ubuntu20.04_01.jpg" alt="SunnyCapturer 在 Ubuntu 20.04 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/Ubuntu20.04_02.jpg"><img src="./_media/images/run_exhibition/Ubuntu20.04_02.jpg" alt="SunnyCapturer 在 Ubuntu 20.04 上的运行截图 2" width="420"></a></p>
 
-- 名称：SunnyCapturer 3.x
+<p><a href="./_media/images/run_exhibition/Ubuntu20.04_03.jpg"><img src="./_media/images/run_exhibition/Ubuntu20.04_03.jpg" alt="SunnyCapturer 在 Ubuntu 20.04 上的运行截图 3" width="420"></a></p>
 
-- 简介：A screenshot tool, and to achieve the function of the general module encapsulation
+### Ubuntu 24.04
 
-- 札记：
+<p><a href="./_media/images/run_exhibition/Ubuntu24.04_01.jpg"><img src="./_media/images/run_exhibition/Ubuntu24.04_01.jpg" alt="SunnyCapturer 在 Ubuntu 24.04 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/Ubuntu24.04_02.jpg"><img src="./_media/images/run_exhibition/Ubuntu24.04_02.jpg" alt="SunnyCapturer 在 Ubuntu 24.04 上的运行截图 2" width="420"></a></p>
 
-  1. 主力开发时间为 11/22/2024   - 5/16/2025 ；现在已停止维护。转向开发 SunnyCapturer v5.x 版本；
+<p><a href="./_media/images/run_exhibition/Ubuntu24.04_03.jpg"><img src="./_media/images/run_exhibition/Ubuntu24.04_03.jpg" alt="SunnyCapturer 在 Ubuntu 24.04 上的运行截图 3" width="420"></a> <a href="./_media/images/run_exhibition/Ubuntu24.04_04.jpg"><img src="./_media/images/run_exhibition/Ubuntu24.04_04.jpg" alt="SunnyCapturer 在 Ubuntu 24.04 上的运行截图 4" width="420"></a></p>
 
-  2. 核心功能：
+### Deepin V23
 
-     - 全新 UI 设计，更加简约和美观，同时支持多种暗色主题
-     - 保留之前全部截图和标注功能；离线 OCR(CPU / GPU) 和 在线 OCR，在线图片翻译
-     - 上架微软商店，以及Linux 多个发行版的软件商店
+<p><a href="./_media/images/run_exhibition/Deepin23_01.jpg"><img src="./_media/images/run_exhibition/Deepin23_01.jpg" alt="SunnyCapturer 在 Deepin V23 上的运行截图 1" width="420"></a> <a href="./_media/images/run_exhibition/Deepin23_02.jpg"><img src="./_media/images/run_exhibition/Deepin23_02.jpg" alt="SunnyCapturer 在 Deepin V23 上的运行截图 2" width="420"></a></p>
 
-  3. 构建环境：
+<p><a href="./_media/images/run_exhibition/Deepin23_03.jpg"><img src="./_media/images/run_exhibition/Deepin23_03.jpg" alt="SunnyCapturer 在 Deepin V23 上的运行截图 3" width="420"></a></p>
 
-     Qt >= 6.8 | CMake >= 3.20 | MSVC >= 2022 | GCC >= 913
+### openKylin 2.0
 
-  4. 支持 Windows 10-11  / Linux (Ubuntu 24.04 LTS / Deepin V23)
+<p><a href="./_media/images/run_exhibition/OpenKylin2.0_01.jpg"><img src="./_media/images/run_exhibition/OpenKylin2.0_01.jpg" alt="SunnyCapturer 在 openKylin 2.0 上的运行截图 1" width="420"></a></p>
 
-- 源码：
+### Deepin V23 · ARM64
 
-  1. 官网介绍：[https://sunnycapturer.xmuli.tech](https://sunnycapturer.xmuli.tech/)
-  2. 源码镜像地址： [4th-SunnyCapturer-v3.x-Code](https://github.com/XMuli/SunnyCapturer/tree/master/4th-SunnyCapturer-v3.x-Code) TBD
-  3. 原始仓库地址： GitHub
-  4. 累计发布版本： [Release](https://github.com/XMuli/SunnyCapturer/releases) V3.0 - V3.2（累计 ≥ 6个版本）
+<p><a href="./_media/images/run_exhibition/ARM64_Deepin_V23.jpg"><img src="./_media/images/run_exhibition/ARM64_Deepin_V23.jpg" alt="SunnyCapturer 在 Deepin V23 · ARM64 上的运行截图 1" width="420"></a></p>
 
-- 截图效果：
+### Deepin V23 · Loongson
 
-   <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2025/202510220110391.png" width="70%"/>
+<p><a href="./_media/images/run_exhibition/Loongson_Deepin_V23.jpg"><img src="./_media/images/run_exhibition/Loongson_Deepin_V23.jpg" alt="SunnyCapturer 在 Deepin V23 · Loongson 上的运行截图 1" width="420"></a></p>
 
+## 状态
 
+SunnyCapturer 不再进行功能更新。Windows 上的后续开发请使用 **SnipArc**。
 
-### 3rd 版本 - SunnyCapturer 2.x
+## 链接
 
-- 名称：sunny-screenshot
+| | |
+| --- | --- |
+| **官网** | https://sunnycapturer.xmuli.tech/ |
+| **完整兼容清单** | https://sunnycapturer.xmuli.tech/legacy-site.html#/zh-cn/supported_os |
+| **作品档案条目** | https://screenshot-archive.xmuli.tech/sunnycapturer/ |
+| **GitHub** | https://github.com/XMuli/SunnyCapturer |
+| **历史发布** | https://github.com/XMuli/SunnyCapturer/releases |
 
-- 简介：A screenshot tool, and to achieve the function of the general module encapsulation
+## 截图作品系列
 
-- 札记：
+ShotX → FLIPPED → Sunny → SunnyCapturer → SnipArc。  
+[完整作品档案](https://screenshot-archive.xmuli.tech/)
 
-  1. 主力开发时间为 8/8/2024  - 12/1/2024  ；现在已停止维护。转向开发 SunnyCapturer v3.x 版本；
+## 许可证
 
-  2. 核心功能：
+Copyright (c) 2023–2026 WENGENG ZHANG
 
-     在线 OCR 和在线图片翻译
+SunnyCapturer 的原创代码与文档采用 [GNU GPL v3.0](./LICENSE)（GPL-3.0-only）。历史源码快照与第三方组件保留各自的许可声明。
 
-     支持脚本自动在 Window 和 Linux 各种平台自动都见 .deb / .dmg / 
+## 联系
 
-     **离线 OCR (CPU & GPU)** 
-
-     > 通过本地离线引擎，离线提取图片中的文字
-
-     - 无需要任何注册和 key 的输入
-     - 全程断网离线本地运行和识别
-     - 支持 CPU 和 GPU 模式（叉腰）：
-       - CPU 版本：通用性强，占用内存更少，对于单张图片解析快，批量图片耗时大（普通用户推荐）
-       - GPU 版本：仅支持 N 卡，占用内用多，但对于批量解析大量图片，耗时是 CPU 版本是 1/2 ~ 1/3 时间，很快（高级 N 卡推荐）
-       - 仅支持 win 64 bit 系统；均支持单张图片和批量图片识别解析，直接拖曳到窗口即可。
-
-  3. 构建环境：
-
-     Qt >= 5.15.2 | CMake >= 3.16 | MSVC >= 2019 | MinGW >= 8.1.0 | GCC >= 9.4 | Clang >= 12.0
-
-  4. 支持 Windows 10-11  / Macos 13.2 / Linux (Ubuntu 24.04 LTS / Deepin V20.9-V23 / openKylin 1.0.x)
-
-  5. FLIPPED 已采用 MIT 宽松协议，开源全部代码，帮助新人降低 C++ / Qt 门槛，可轻松编写一个截图项目
-
-- 源码：
-
-  1. 官网介绍：[https://sunny.xmuli.tech](https://sunny.xmuli.tech/#/)
-  2. 源码镜像地址： [3rd-SunnyCapturer-v2.x-Code](https://github.com/XMuli/SunnyCapturer/tree/master/3rd-SunnyCapturer-v2.x-Code) TBD
-  3. 原始仓库地址： GitHub
-  4. 累计发布版本： [Release](https://github.com/XMuli/SunnyCapturer/releases) V2.0 - V2.4（累计 ≥ 5个版本）
-
-- 截图效果：
-
-   <img src="https://private-user-images.githubusercontent.com/33887845/379350274-e5bfceb6-bd49-4a14-9438-009977e7c4f8.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjEwNjYwODMsIm5iZiI6MTc2MTA2NTc4MywicGF0aCI6Ii8zMzg4Nzg0NS8zNzkzNTAyNzQtZTViZmNlYjYtYmQ0OS00YTE0LTk0MzgtMDA5OTc3ZTdjNGY4LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDIxVDE2NTYyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFjMzBjOTYxMGZkODMxZTZmNDQzYjEwOTY3MDQxZGUxY2VlNTFlMTM0MDk1NTE4Y2FmNDc1ZWY2OWQ4MWYxZGQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.cHmAinONSWcPzwXoDj6A0JGkuaEHU-dIyj1vU2ociqo" width="70%"/>
-
-    <img src="https://private-user-images.githubusercontent.com/33887845/379350590-090e075d-4ee0-4cd4-a776-de4bc13053a1.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjEwNjYwODMsIm5iZiI6MTc2MTA2NTc4MywicGF0aCI6Ii8zMzg4Nzg0NS8zNzkzNTA1OTAtMDkwZTA3NWQtNGVlMC00Y2Q0LWE3NzYtZGU0YmMxMzA1M2ExLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDIxVDE2NTYyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI3ODU3MDgxN2E0ZDZiYzNlZGZjZGYzMTc1NmM5MTI4OGMyOTk1MGQxNGE2NTBmMjJmZTVmNmEwMTEwNzA3MDkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.dNs2mMI8mzWp2rq0PlnRToSTpUte304sSC-dbffbP9w" width="70%"/>
-
-   
-
-  
-
-
-
-### 2nd 版本 - SUNNY 1.x
-
-- 名称：Sunny
-
-- 简介：A screenshot tool, and to achieve the function of the general module encapsulation
-
-- 札记：
-
-  1. 主力开发时间为 8/23/2023 - 5/28/2024 ，后维护至 8/28/2024 ；现在已停止维护。转向开发 SunnyCapturer v2.x 版本；
-
-  2. 核心功能是支持在线 OCR 和图片翻译功能
-
-  3. 构建环境：
-
-     Qt >= 5.15.2 | CMake >= 3.16 | MSVC >= 2019 | MinGW >= 8.1.0 | GCC >= 9.4 | Clang >= 12.0
-
-  4. 支持 Windows 10-11  / Macos 13.2 / Linux (Ubuntu 22.04 LTS / Deepin V20.9-V23 / openKylin 1.0.x)
-
-  5. FLIPPED 已采用 MIT 宽松协议，开源全部代码，帮助新人降低 C++ / Qt 门槛，可轻松编写一个截图项目
-
-- 源码：
-
-  1. 官网介绍：[https://sunny.xmuli.tech](https://sunny.xmuli.tech/#/)
-  2. 视频演示：[FLIPPED 跨平台的截图贴图软件 -- MACOS / WINDOWS / LINUX 运行演示](https://www.bilibili.com/video/BV1rX4y1D7EZ)
-  3. 源码镜像地址： [2nd-SunnyCapturer-v1.x-Code](https://github.com/XMuli/SunnyCapturer/tree/master/2nd-SunnyCapturer-v1.x-Code)
-  4. 原始仓库地址： [SunnyCapturer-2nd](https://github.com/SunnyCapturer/SunnyCapturer-2nd)
-  5. 累计发布版本： [Release](https://github.com/XMuli/SunnyCapturer/releases?page=2) V1.0 - V1.6.3     &  [SunnyPages](https://github.com/XMuli/SunnyPages) （累计 ≥ 8个版本）
-
-- 截图效果：
-
-   <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2025/202510220040440.png" width="70%"/>
-
-   <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2025/202510220041960.png" width="70%"/>
-
-  
-
-
-
-
-
-### 1st 版本 - FLIPPED 
-
-- 名称：FLIPPED  
-
-- 简介：简洁且漂亮的截图的软件工具，支持 Windows，MacOS，Linux 平台
-
-- 札记：
-
-  1. 主力开发时间为 9/25/2021 - 8/21/2023，后维护至 1/25/2025；现在已停止维护。转向开发 SunnyCapturer v1.x 版本；
-
-  2. 核心功能是支持基础的离线全部标注功能，且同时支持三大操作系统平台，构建原生包
-
-  3. 构建环境：
-
-     Qt >= 5.15.2 | CMake >= 3.16 | MSVC >= 2019 | MinGW >= 8.1.0 | GCC >= 9.4 | Clang >= 12.0
-
-  4. 支持 Windows 10-11  / Macos 13.2 / Linux (Ubuntu 22.04 LTS / Deepin V20.9-V23 / openKylin 1.0.x)
-
-  5. FLIPPED 已采用 MIT 宽松协议，开源全部代码，帮助新人降低 C++ / Qt 门槛，可轻松编写一个截图项目
-
-- 源码：
-
-  1. 官网介绍：[https://flipped.xmuli.tech/](https://flipped.xmuli.tech/)
-  2. 视频演示：[FLIPPED 跨平台的截图贴图软件 -- MACOS / WINDOWS / LINUX 运行演示](https://www.bilibili.com/video/BV1rX4y1D7EZ)
-  3. 源码镜像地址： [1st_FLIPPED-Screenshot-Code](https://github.com/XMuli/SunnyCapturer/tree/master/1st_FLIPPED-Screenshot-Code)
-  4. 原始仓库地址： [FLIPPED](https://github.com/SunnyCapturer/FLIPPED)
-  5. 累计发布版本： [releases](https://github.com/SunnyCapturer/FLIPPED/releases)  V0.1 - V1.3.2 （累计 ≥ 27 个版本）
-
-- 截图效果：
-
-   <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2025/202510220033729.png" width="80%"/>
-
+- **Mosuzo 工作室** — https://mosuzo.com/
+- **个人 GitHub** — https://github.com/XMuli
+- **QQ 反馈群** — 418103279 · https://qm.qq.com/q/ff0xkauRdm
